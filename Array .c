@@ -13,7 +13,7 @@ poly[0] → coefficient of 1st term
 poly[1] → exponent of 1st term
 poly[2] → coefficient of 2nd term
 poly[3] → exponent of 2nd term
-...
+
 */
 
 #include <stdio.h>
